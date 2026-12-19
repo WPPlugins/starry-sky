@@ -1,0 +1,64 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "starry/sky",
+	"version": "1.0.0",
+	"title": "Starry Sky",
+	"category": "media",
+	"icon": "star-filled",
+	"description": "A cover-like container with a realistic black starry sky that reacts to mouse movement. Drop any blocks on top.",
+	"keywords": [ "cover", "stars", "sky", "night", "hero", "parallax" ],
+	"textdomain": "starry-sky",
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ],
+		"spacing": {
+			"padding": true,
+			"margin": [ "top", "bottom" ]
+		},
+		"color": {
+			"text": true,
+			"background": false,
+			"link": true
+		}
+	},
+	"attributes": {
+		"minHeight": {
+			"type": "number",
+			"default": 500
+		},
+		"starDensity": {
+			"type": "number",
+			"default": 1
+		},
+		"skyColor": {
+			"type": "string",
+			"default": "#05060a"
+		},
+		"interactive": {
+			"type": "boolean",
+			"default": true
+		},
+		"twinkle": {
+			"type": "boolean",
+			"default": true
+		},
+		"shootingStars": {
+			"type": "boolean",
+			"default": true
+		},
+		"meteorRate": {
+			"type": "number",
+			"default": 4
+		},
+		"verticalAlignment": {
+			"type": "string",
+			"default": "center"
+		}
+	},
+	"editorScript": "starry-sky-editor",
+	"viewScript": "starry-sky-view",
+	"style": "starry-sky-style",
+	"editorStyle": "starry-sky-editor-style"
+}

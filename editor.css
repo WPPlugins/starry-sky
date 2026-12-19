@@ -1,0 +1,21 @@
+/**
+ * Starry Sky — editor-only styles.
+ */
+
+/* Keep the canvas from swallowing clicks so inner blocks stay selectable. */
+.editor-styles-wrapper .wp-block-starry-sky .starry-sky__canvas {
+	pointer-events: none;
+}
+
+/* Ensure the inner blocks list can receive interaction in the editor. */
+.editor-styles-wrapper .wp-block-starry-sky .starry-sky__inner {
+	position: relative;
+	z-index: 1;
+}
+
+/* A faint outline while editing so the block bounds are visible even on a
+   very dark sky, without affecting the front end. */
+.editor-styles-wrapper .wp-block-starry-sky {
+	outline: 1px solid rgba( 255, 255, 255, 0.06 );
+	outline-offset: -1px;
+}
